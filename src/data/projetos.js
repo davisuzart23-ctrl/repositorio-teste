@@ -27,5 +27,63 @@ export const projetos = [
         detalhes: 'site feito para vc mesmo personalizar',
         tecnologias: ['HTML', 'CSS'],
         repositorio: 'htps://github.com/Rul3ss/Jdev/'
+ 
+    },
+
+
+    {
+        id: 4,
+        titulo: 'site moldavel',
+        descricao: 'Sua criatividade moldara o site',
+        detalhes: 'site feito para vc mesmo personalizar',
+        tecnologias: ['HTML', 'CSS'],
+        repositorio: 'htps://github.com/Rul3ss/Jdev/'
+    },
+
+
+    {
+        id: 5,
+        titulo: 'site mudavel',
+        descricao: 'Sua criatividade moldara o site',
+        detalhes: 'site feito para vc mesmo personalizar',
+        tecnologias: ['HTML', 'CSS'],
+        repositorio: 'htps://github.com/Rul3ss/Jdev/'
+    },
+
+
+
+    {
+        id: 6,
+        titulo: 'site diferente',
+        descricao: 'Sua criatividade moldara o site',
+        detalhes: 'site feito para vc mesmo personalizar',
+        tecnologias: ['HTML', 'CSS'],
+        repositorio: 'htps://github.com/Rul3ss/Jdev/'
     },
 ]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

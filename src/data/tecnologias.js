@@ -5,3 +5,12 @@ export const coresDasTecnologias = {
   JavaScript: 'ambar',
   React: 'teal',
 }
+
+export const tecnologias = [
+  'HTML',
+  'CSS',
+  'JavaScript',
+  'React',
+  'Bootstrap',
+  'Python',
+]
