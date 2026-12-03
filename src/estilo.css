@@ -61,7 +61,9 @@
   /* FUNDO DAS SEÇÕES ALTERNADAS. Mudar altera só a faixa "Onde estudei" da Home
      (Secao com alternada, aula 30), que fica de uma cor diferente da seção
      vizinha. */
-  --fundo-2: #0e1320;
+  --fundo-2: rgba(14, 19, 32, 0.82);
+  /* CAMADA SOBRE A FOTO DE FUNDO, para manter o texto legível. */
+  --fundo-imagem-overlay: rgba(11, 15, 23, 0.78);
   /* FUNDO DOS CARTÕES (a "superfície" que fica por cima do fundo). Mudar
      altera: Card/CardProjeto (aula 29), Formacao (aula 30), painel de filtros
      do ListaProjetos (aula 31), formulário e caixas do Contato/ProjetoDetalhe
@@ -220,7 +222,8 @@
 
   /* ---- FUNDOS ---- */
   --fundo: #f4fbfa;
-  --fundo-2: #e6f4f2;
+  --fundo-2: rgba(230, 244, 242, 0.88);
+  --fundo-imagem-overlay: rgba(244, 251, 250, 0.82);
   --superficie: #ffffff;
   --cabecalho-fundo: rgba(244, 251, 250, 0.92);
 
@@ -313,7 +316,13 @@ html {
       font-size → tamanho da letra normal; line-height → espaço entre as linhas. */
 body {
   margin: 0;
-  background: var(--fundo);
+  background-color: var(--fundo);
+  background-image:
+    linear-gradient(var(--fundo-imagem-overlay), var(--fundo-imagem-overlay)),
+    url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuiZPqbhufFpSZdBYD_GWdLB64JDpBWSjT_uOW0xG4VQ&s=10');
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
   color: var(--texto);
   font-family: var(--fonte-texto);
   font-size: 1.0625rem;
@@ -1082,7 +1091,7 @@ main > .secao:last-child {
   background: radial-gradient(
     120% 90% at 82% -20%,
     var(--degrade-hero) 0%,
-    var(--fundo) 60%
+    transparent 60%
   );
   border-bottom: 1px solid var(--borda);
 }
@@ -1535,7 +1544,7 @@ main > .secao:last-child {
   background: radial-gradient(
     120% 140% at 82% -40%,
     var(--degrade-hero) 0%,
-    var(--fundo) 62%
+    transparent 62%
   );
   border-bottom: 1px solid var(--borda);
 }
@@ -2141,7 +2150,7 @@ textarea.campo__entrada {
   background: radial-gradient(
     120% 90% at 50% -20%,
     var(--degrade-hero) 0%,
-    var(--fundo) 60%
+    transparent 60%
   );
 }
 
