@@ -1,10 +1,10 @@
 export const perfil = {
-    nome: 'Davi Nogueira',
+    nome: 'Davi Nogueira Guimarães Suzart',
     usuario: 'Davi',
     cargo: 'Estudante',
     cidade: 'Cruz das Almas',
     email: 'davisuzart23@gmail.com',
-    resumo: 'Estou aprendendo coisas coisaveis',
+    resumo: 'Olá, sou Davi Nogueira Guimarães Suzart, aprendendo a programar com o curso da UFRB.',
     habilidades: ['HTML', 'CSS'],
      formacao: [
     {
@@ -24,7 +24,7 @@ export const perfil = {
     {
       id: 3,
       curso: 'Ensino médio',
-      local: 'Escola estadual · 2024',
+      local: 'CETEP · 2026',
       descricao:
         'Onde comecei a me interessar por tecnologia, nas aulas de informática.',
     },

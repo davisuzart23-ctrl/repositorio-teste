@@ -37,7 +37,6 @@ function App() {
             <Perfil
               nome={perfil.nome}
               cidade={perfil.cidade}
-              resumo={perfil.resumo}
               bio={perfil.bio}
             />
             <Card>

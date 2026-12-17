@@ -66,10 +66,11 @@ function ListaProjetos({ projetos }) {
           {filtrados.map((projeto) => (
             <CardProjeto
               key={projeto.id}
+              id={projeto.id}
               titulo={projeto.titulo}
               descricao={projeto.descricao}
               tecnologias={projeto.tecnologias}
-               repositorio={projeto.repositorio}
+              repositorio={projeto.repositorio}
             />
           ))}
         </div>
